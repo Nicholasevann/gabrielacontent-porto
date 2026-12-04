@@ -1,17 +1,18 @@
 {
   "profile": {
     "name": "Gabriela Isabell",
-    "intro": "I plan, film and edit short-form video for brands and creators, from beauty tutorials to on-location product stories.",
-    "about": "I am a Bali-based content creator and video editor. Since 2020, I have helped brands and creators bring their ideas to Reels and TikTok. I enjoy working on both sides of the camera, turning a brief into a script, a shoot and an edit that feels right for the audience.",
     "email": "bebyisabell@gmail.com",
     "location": "Bali, Indonesia",
+    "intro": "I plan, film and edit short-form video for brands and creators, from beauty tutorials to on-location product stories.",
+    "about": "I am a Bali-based content creator and video editor. Since 2020, I have helped brands and creators bring their ideas to Reels and TikTok. I enjoy working on both sides of the camera, turning a brief into a script, a shoot and an edit that feels right for the audience.",
+    "hero": "/media/hero.webp",
+    "detail": "/media/rootsy-picnic.webp",
+    "aboutImage": "/media/about.webp",
+    "headline": "Stories with",
+    "emphasis": "perspective.",
     "experience": "Figures from my wider client portfolio at the time of reporting.",
     "toolkit": "I use CapCut for short-form edits and Photoshop, Illustrator, Canva and Figma for supporting graphics.",
     "feedback": "Clients highlighted responsive communication, attention to detail and openness to feedback.",
-    "instagram": "https://www.instagram.com/gabriela.dominiquee/",
-    "tiktok": "https://www.tiktok.com/@gabriela.dominiquee",
-    "linkedin": "https://www.linkedin.com/in/gabriela-isabell-dominique-kaparang-833bba26b/",
-    "whatsapp": "https://wa.me/6281573027842",
     "metrics": [
       {
         "value": "28M",
@@ -30,55 +31,58 @@
         "label": "Completed projects"
       }
     ],
-    "detail": "/media/rootsy-picnic.webp"
+    "instagram": "https://www.instagram.com/gabriela.dominiquee/",
+    "tiktok": "https://www.tiktok.com/@gabriela.dominiquee",
+    "linkedin": "https://www.linkedin.com/in/gabriela-isabell-dominique-kaparang-833bba26b/",
+    "whatsapp": "https://wa.me/6281573027842"
   },
   "projects": [
     {
       "id": "haley-kim",
-      "title": "Haley Kim",
       "category": "creator",
-      "focus": "Beauty · TikTok editing",
+      "title": "Haley Kim",
       "summary": "For beauty creator Haley Kim, I planned TikTok content, wrote scripts and edited short makeup tutorials during the account’s first six months.",
+      "focus": "Creative Producer",
       "result": "The new account grew from zero to over 60,000 followers in six months.",
       "source": "https://giraffe-f97g14.my.canva.site/#PBMyTs8wKz73B4QV",
       "cover": "/media/haley-kim-film-1-poster.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/haley-kim-film-1.mp4",
-          "poster": "/media/haley-kim-film-1-poster.webp",
-          "alt": "Haley’s beauty tutorial in a vertical close-up."
+          "type": "video",
+          "alt": "Haley’s beauty tutorial in a vertical close-up.",
+          "poster": "/media/haley-kim-film-1-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/haley-kim-film-2.mp4",
-          "poster": "/media/haley-kim-film-2-poster.webp",
-          "alt": "Haley demonstrates a makeup application in close-up."
-        },
-        {
           "type": "video",
-          "src": "/media/haley-kim-film-3.mp4",
-          "poster": "/media/haley-kim-film-3-poster.webp",
-          "alt": "A close-up beauty demonstration by Haley Kim."
+          "alt": "Haley demonstrates a makeup application in close-up.",
+          "poster": "/media/haley-kim-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/haley-kim-film-3.mp4",
+          "type": "video",
+          "alt": "A close-up beauty demonstration by Haley Kim.",
+          "poster": "/media/haley-kim-film-3-poster.webp"
+        },
+        {
           "src": "/media/haley-kim-c7.webp",
+          "type": "image",
           "alt": "Archived Haley Kim profile showing the follower count."
         },
         {
-          "type": "image",
           "src": "/media/haley-kim-c50.webp",
+          "type": "image",
           "alt": "Haley Kim’s profile and published beauty clips."
         }
       ]
     },
     {
       "id": "ciputra-beach-resort",
-      "title": "Ciputra Resort Askana",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Ciputra Resort Askana",
       "summary": "A photography collection of interiors, bedrooms and dining details at Ciputra Resort Askana. The images move between room views and the smaller details within each space.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/ciputra-beach-resort",
       "cover": "/media/ciputra-beach-resort-01.webp",
@@ -142,76 +146,75 @@
     },
     {
       "id": "arealama",
-      "title": "Arealama",
       "category": "social",
-      "focus": "Fashion retail · Social campaigns",
+      "title": "Arealama",
       "summary": "For an Indonesian Korean-thrift retailer, I planned campaigns around individual finds and the community shopping for them. The archive pairs campaign posts with local coverage in Bandung.",
+      "focus": "Fashion retail · Social campaigns",
       "result": "The original case study reports sales of more than IDR 1 billion during this work.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBRrWDtsvh3MQ0Ht",
       "cover": "/media/arealama-s67.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/arealama-s67.webp",
+          "type": "image",
           "alt": "Four Arealama campaign posts from the brand’s feed."
         },
         {
-          "type": "image",
           "src": "/media/arealama-s56.webp",
+          "type": "image",
           "alt": "An on-location fashion campaign reel."
         },
         {
-          "type": "image",
           "src": "/media/arealama-s3.webp",
+          "type": "image",
           "alt": "Local coverage of Arealama in Bandung."
         },
         {
-          "type": "image",
           "src": "/media/arealama-s72.webp",
+          "type": "image",
           "alt": "Engagement on an Arealama campaign post."
         }
       ]
     },
     {
       "id": "unilever",
-      "title": "Unilever · CleanTok",
       "category": "creator",
-      "focus": "Home care · Content production",
+      "title": "Unilever · CleanTok",
       "summary": "Through the Upwork Plus Talent Cloud, I produced home-organisation and cleaning demonstrations for Unilever’s CleanTok campaign. Cleanipedia published the videos on its Indonesian TikTok account.",
-      "result": "",
+      "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PB7mNWFCx9JXjn1d",
       "cover": "/media/unilever-film-1-poster.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/unilever-film-1.mp4",
-          "poster": "/media/unilever-film-1-poster.webp",
-          "alt": "A household cleaning demonstration for Cleanipedia."
-        },
-        {
           "type": "video",
-          "src": "/media/unilever-film-2.mp4",
-          "poster": "/media/unilever-film-2-poster.webp",
-          "alt": "Home organisation and cleaning in a living space."
+          "alt": "A household cleaning demonstration for Cleanipedia.",
+          "poster": "/media/unilever-film-1-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/unilever-film-2.mp4",
+          "type": "video",
+          "alt": "Home organisation and cleaning in a living space.",
+          "poster": "/media/unilever-film-2-poster.webp"
+        },
+        {
           "src": "/media/unilever-c56.webp",
+          "type": "image",
           "alt": "Cleanipedia Indonesia’s TikTok account."
         },
         {
-          "type": "image",
           "src": "/media/unilever-c82.webp",
+          "type": "image",
           "alt": "The Unilever Videography Talent Cloud listing."
         }
       ]
     },
     {
       "id": "te-amo",
-      "title": "Ti Amo Bali",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Ti Amo Bali",
       "summary": "A photography collection of Ti Amo Bali resort, bringing together its poolside architecture, guest rooms, lounge, bathroom and spa space. Breakfast scenes and the surrounding landscape complete the ten-image selection.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/te-amo",
       "cover": "/media/te-amo-02.webp",
@@ -270,9 +273,13 @@
     },
     {
       "id": "sleepfolio",
-      "title": "Sleepfolio",
       "category": "social",
+      "title": "Sleepfolio",
       "summary": "I managed Instagram content for this Singapore sleep brand, planning, filming and editing a series around its weighted sleep mask. The gallery pairs the published feed with three videos and the campaign’s reach reports.",
+      "focus": "Creative Producer",
+      "result": "From 7 to 31 July, Instagram recorded 8,194 accounts reached and 13,642 impressions. A separate reel reached 16,867 accounts.",
+      "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBLdY6Chyhb0qzGH",
+      "alsoIn": "creator",
       "cover": "/media/sleepfolio-cover.webp",
       "media": [
         {
@@ -286,102 +293,97 @@
           "alt": "Four Sleepfolio reels illustrating the mask in everyday use."
         },
         {
-          "type": "video",
           "src": "/media/sleepfolio-film.mp4",
-          "poster": "/media/sleepfolio-film-poster.webp",
-          "alt": "An evening routine featuring the Sleepfolio mask."
+          "type": "video",
+          "alt": "An evening routine featuring the Sleepfolio mask.",
+          "poster": "/media/sleepfolio-film-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/sleepfolio-film-2.mp4",
-          "poster": "/media/sleepfolio-film-2-poster.webp",
-          "alt": "The sleep mask shown on camera."
-        },
-        {
           "type": "video",
-          "src": "/media/sleepfolio-film-3.mp4",
-          "poster": "/media/sleepfolio-film-3-poster.webp",
-          "alt": "A bedroom routine featuring the weighted sleep mask."
+          "alt": "The sleep mask shown on camera.",
+          "poster": "/media/sleepfolio-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/sleepfolio-film-3.mp4",
+          "type": "video",
+          "alt": "A bedroom routine featuring the weighted sleep mask.",
+          "poster": "/media/sleepfolio-film-3-poster.webp"
+        },
+        {
           "src": "/media/sleepfolio-s40.webp",
+          "type": "image",
           "alt": "July reach report showing 8,194 accounts reached."
         },
         {
-          "type": "image",
           "src": "/media/sleepfolio-s38.webp",
+          "type": "image",
           "alt": "Individual reel insights showing 16,867 accounts reached."
         }
-      ],
-      "focus": "Social strategy · Reels",
-      "alsoIn": "creator",
-      "result": "From 7 to 31 July, Instagram recorded 8,194 accounts reached and 13,642 impressions. A separate reel reached 16,867 accounts.",
-      "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBLdY6Chyhb0qzGH"
+      ]
     },
     {
       "id": "rednex",
-      "title": "Rednex",
       "category": "social",
-      "focus": "YouTube marketing",
+      "title": "Rednex",
       "summary": "I worked on YouTube marketing for the Swedish band Rednex. The campaign focused on helping listeners discover the band’s existing music videos.",
+      "focus": "YouTube marketing",
       "result": "The archived YouTube page for “Hold Me for a While” shows 28,077,955 lifetime views.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBW8VX0sskmFFRZN",
       "cover": "/media/rednex-s30.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/rednex-s30.webp",
+          "type": "image",
           "alt": "Rednex’s YouTube channel and music video library."
         },
         {
-          "type": "image",
           "src": "/media/rednex-s15.webp",
+          "type": "image",
           "alt": "Music video listings on the Rednex channel."
         },
         {
-          "type": "image",
           "src": "/media/rednex-s10.webp",
+          "type": "image",
           "alt": "The archived view count for Hold Me for a While."
         }
       ]
     },
     {
       "id": "rootsy",
-      "title": "Rootsy",
       "category": "creator",
-      "focus": "Drinks · Content production",
+      "title": "Rootsy",
       "summary": "Through Kitanara, I planned, shot and edited social video for Rootsy. A picnic film presents the drinks up close, while presenter-led and weekday lifestyle edits show other ways to introduce the range.",
-      "result": "",
+      "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBpdmKxmn6rkcrD8",
       "cover": "/media/rootsy-picnic.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/rootsy-film.mp4",
-          "poster": "/media/rootsy-film-poster.webp",
-          "alt": "Rootsy bottles arranged for a picnic."
+          "type": "video",
+          "alt": "Rootsy bottles arranged for a picnic.",
+          "poster": "/media/rootsy-film-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/rootsy-film-2.mp4",
-          "poster": "/media/rootsy-film-2-poster.webp",
-          "alt": "An on-camera introduction to a Rootsy drink."
-        },
-        {
           "type": "video",
-          "src": "/media/rootsy-film-3.mp4",
-          "poster": "/media/rootsy-film-3-poster.webp",
-          "alt": "A weekday lifestyle edit for Rootsy."
+          "alt": "An on-camera introduction to a Rootsy drink.",
+          "poster": "/media/rootsy-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/rootsy-film-3.mp4",
+          "type": "video",
+          "alt": "A weekday lifestyle edit for Rootsy.",
+          "poster": "/media/rootsy-film-3-poster.webp"
+        },
+        {
           "src": "/media/rootsy-c45.webp",
+          "type": "image",
           "alt": "Gabriela presents a Rootsy drink."
         },
         {
-          "type": "image",
           "src": "/media/rootsy-c59.webp",
+          "type": "image",
           "alt": "The Rootsy Instagram profile."
         },
         {
@@ -398,10 +400,10 @@
     },
     {
       "id": "kayun-shali",
-      "title": "Kayun Shali",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Kayun Shali",
       "summary": "A photography collection for Kayun Shali restaurant, from its curved roof and open dining spaces to table settings, drinks and plated dishes. Ten selected images bring together the setting and the food.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/kayun-shali",
       "cover": "/media/kayun-shali-01.webp",
@@ -460,85 +462,84 @@
     },
     {
       "id": "divine-silhouette",
-      "title": "Divine Silhouette",
       "category": "creator",
-      "focus": "Fashion editorial · Graphic design",
+      "title": "Divine Silhouette",
       "summary": "I created magazine layouts and fashion-show story graphics for this Montréal label. The editorial work ranges from a pink cover to interior spreads combining portraits, product recommendations and typography.",
-      "result": "",
+      "focus": "Creative Producer",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBvStdXDwY4ZW2jz",
       "cover": "/media/divine-silhouette-s84.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/divine-silhouette-s84.webp",
+          "type": "image",
           "alt": "Divine Silhouette fashion magazine cover."
         },
         {
-          "type": "image",
           "src": "/media/divine-silhouette-s68.webp",
+          "type": "image",
           "alt": "Magazine page with a fashion portrait and morning rituals feature."
         },
         {
-          "type": "image",
           "src": "/media/divine-silhouette-s26.webp",
+          "type": "image",
           "alt": "Editorial page with recipes and illustrated details."
         },
         {
-          "type": "image",
           "src": "/media/divine-silhouette-s4.webp",
+          "type": "image",
           "alt": "Healthy recipes spread for Divine Silhouette."
         }
       ]
     },
     {
       "id": "dessert-edit",
-      "title": "Lukumades · The Dessert Edit",
       "category": "creator",
-      "focus": "Food · Short-form video",
+      "title": "Lukumades · The Dessert Edit",
       "summary": "I planned and edited Instagram content for the Greek doughnut brand through Kitanara. The films cover the visit from the street outside to a first taste at the table.",
+      "focus": "Content Creator",
       "result": "The creator portfolio reports that the videos reached tens of thousands of views.",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0kJflD53r5RnbM",
       "cover": "/media/dessert-story.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/dessert-film.mp4",
-          "poster": "/media/dessert-film-poster.webp",
-          "alt": "A first taste of Lukumades doughnuts."
+          "type": "video",
+          "alt": "A first taste of Lukumades doughnuts.",
+          "poster": "/media/dessert-film-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/dessert-edit-film-2.mp4",
-          "poster": "/media/dessert-edit-film-2-poster.webp",
-          "alt": "A street scene introduces a Lukumades location."
-        },
-        {
           "type": "video",
-          "src": "/media/dessert-edit-film-3.mp4",
-          "poster": "/media/dessert-edit-film-3-poster.webp",
-          "alt": "A presenter outside a Lukumades location."
+          "alt": "A street scene introduces a Lukumades location.",
+          "poster": "/media/dessert-edit-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/dessert-edit-film-3.mp4",
+          "type": "video",
+          "alt": "A presenter outside a Lukumades location.",
+          "poster": "/media/dessert-edit-film-3-poster.webp"
+        },
+        {
           "src": "/media/dessert-edit-c35.webp",
+          "type": "image",
           "alt": "Lukumades reel with its archived view count."
         },
         {
-          "type": "image",
           "src": "/media/dessert-edit-c80.webp",
+          "type": "image",
           "alt": "Gabriela introduces a Lukumades location."
         }
       ]
     },
     {
       "id": "sola",
-      "title": "SOLA Uluwatu",
       "category": "photo",
-      "alsoIn": "social",
-      "focus": "Photography · Nelens",
+      "title": "SOLA Uluwatu",
       "summary": "Sola’s launch content showed prospective guests the property, from the architecture and interiors to the pool and food. Nelens photographed those spaces, created early Instagram and TikTok content, and handled Instagram posts, Stories and direct messages.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/sola",
+      "alsoIn": "social",
       "cover": "/media/sola-01.webp",
       "media": [
         {
@@ -595,472 +596,437 @@
     },
     {
       "id": "gb-media",
-      "title": "GB Media",
       "category": "social",
-      "focus": "Agency launch · Organic social",
+      "title": "GB Media",
       "summary": "I founded GB Media and ran its social channels. The editorial calendar paired practical advice for freelancers with short tutorials on remote-work tools.",
+      "focus": "Agency launch · Organic social",
       "result": "The account grew from zero to over 500 followers in seven days. The case study reports approximately 20,000 monthly engagements without paid promotion.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBLcC7b1Jc7yCmBs",
       "cover": "/media/gb-media-s50.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/gb-media-s50.webp",
+          "type": "image",
           "alt": "GB Media graphic introducing a freelancing guide."
         },
         {
-          "type": "image",
           "src": "/media/gb-media-s22.webp",
+          "type": "image",
           "alt": "A GB Media post about tools for remote work."
         },
         {
-          "type": "image",
           "src": "/media/gb-media-s42.webp",
+          "type": "image",
           "alt": "The agency’s early Instagram Reels grid."
         },
         {
-          "type": "image",
           "src": "/media/gb-media-s60.webp",
+          "type": "image",
           "alt": "An archived view of GB Media account activity."
         }
       ]
     },
     {
       "id": "rosette",
-      "title": "Rosette Designs & Co",
       "category": "archive",
-      "focus": "Search optimisation",
+      "title": "Rosette Designs & Co",
       "summary": "I optimised the website of a Singapore wedding planner for organic search. The project materials show the search listings and the reporting used to track visibility.",
+      "focus": "Search optimisation",
       "result": "The portfolio documents a second-place result for a wedding-planning search at the time of the campaign.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PB2M4lB3m2rlDtJx",
       "cover": "/media/rosette-s54.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/rosette-s54.webp",
+          "type": "image",
           "alt": "Rosette Designs & Co identity."
         },
         {
-          "type": "image",
           "src": "/media/rosette-s28.webp",
+          "type": "image",
           "alt": "Search results featuring the wedding planner."
         },
         {
-          "type": "image",
           "src": "/media/rosette-s69.webp",
+          "type": "image",
           "alt": "Search visibility report from the project."
         },
         {
-          "type": "image",
           "src": "/media/rosette-s48.webp",
+          "type": "image",
           "alt": "A second archived search results page."
         }
       ]
     },
     {
       "id": "sugar-baby",
-      "title": "The Sugar Baby",
       "category": "social",
-      "focus": "Skincare · Graphic design",
+      "title": "The Sugar Baby",
       "summary": "I designed product graphics for this US skincare brand. The series pairs ingredient-led copy with a consistent pink palette across its Instagram posts.",
+      "focus": "Skincare · Graphic design",
       "result": "The original portfolio records growth from 80,000 to 130,000 Instagram followers during the collaboration.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PB3vWvHLKF9kb16x",
       "cover": "/media/sugar-baby-s43.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/sugar-baby-s43.webp",
+          "type": "image",
           "alt": "Turmeric kojic acid soap campaign artwork."
         },
         {
-          "type": "image",
           "src": "/media/sugar-baby-s70.webp",
+          "type": "image",
           "alt": "A pink product choice graphic for the skincare range."
         },
         {
-          "type": "image",
           "src": "/media/sugar-baby-s55.webp",
+          "type": "image",
           "alt": "A product still life for the skincare campaign."
         },
         {
-          "type": "image",
           "src": "/media/sugar-baby-s0.webp",
+          "type": "image",
           "alt": "Archived Instagram profile for The Sugar Baby."
         }
       ]
     },
     {
       "id": "traveler-door",
-      "title": "Traveler Door",
       "category": "social",
-      "focus": "Social advertising · Graphics",
+      "title": "Traveler Door",
       "summary": "I made meme-based graphics for the travel platform’s advertising campaigns. The examples show how a short caption and an unexpected image can carry an entire social ad.",
-      "result": "",
+      "focus": "Social advertising · Graphics",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PB52LptgSQ8Ljh9y",
       "cover": "/media/traveler-door-s36.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/traveler-door-s36.webp",
+          "type": "image",
           "alt": "An example of Traveler Door’s image-led meme format."
         },
         {
-          "type": "image",
           "src": "/media/traveler-door-s14.webp",
+          "type": "image",
           "alt": "A second visual used in the social campaign."
         },
         {
-          "type": "image",
           "src": "/media/traveler-door-s87.webp",
+          "type": "image",
           "alt": "The travel platform’s public profile."
         }
       ]
     },
     {
       "id": "bubbaduck",
-      "title": "Bubbaduck",
       "category": "archive",
-      "focus": "Shopify · Web design",
+      "title": "Bubbaduck",
       "summary": "I worked with a development partner on the Shopify storefront for this Australian babywear brand. My work covered store design, custom HTML and refinements to the shopping experience.",
-      "result": "",
+      "focus": "Shopify · Web design",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBJXRvq5bTHfTqPM",
       "cover": "/media/bubbaduck-s59.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/bubbaduck-s59.webp",
+          "type": "image",
           "alt": "Bubbaduck’s pink storefront and introductory offer."
         },
         {
-          "type": "image",
           "src": "/media/bubbaduck-s65.webp",
+          "type": "image",
           "alt": "Mobile storefront and shopping interface."
         }
       ]
     },
     {
       "id": "plural",
-      "title": "Plural Studio & Shop",
       "category": "archive",
-      "focus": "Web development · Booking",
+      "title": "Plural Studio & Shop",
       "summary": "Working with a development partner, I helped build the website for a creative studio in Bali. The booking flow gives clients a way to choose and reserve a studio session online.",
-      "result": "",
+      "focus": "Web development · Booking",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PB1nLmDw2msWyP01",
       "cover": "/media/plural-s6.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/plural-s6.webp",
+          "type": "image",
           "alt": "Plural’s landing page featuring a studio photograph."
         },
         {
-          "type": "image",
           "src": "/media/plural-s74.webp",
+          "type": "image",
           "alt": "A monochrome section of the Plural website."
         },
         {
-          "type": "image",
           "src": "/media/plural-s63.webp",
+          "type": "image",
           "alt": "The website’s contact form."
         }
       ]
     },
     {
       "id": "dago-dreampark",
-      "title": "Dago Dreampark",
       "category": "creator",
-      "focus": "Travel · On-location video",
+      "title": "Dago Dreampark",
       "summary": "I planned, filmed and edited short videos that take visitors through Dago Dreampark’s outdoor attractions. The collaboration also included livestreaming and training the park’s in-house content team.",
-      "result": "",
+      "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBY1tk0CF7sgwdfG",
       "cover": "/media/dago-dreampark-c22.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/dago-dreampark-film-1.mp4",
-          "poster": "/media/dago-dreampark-film-1-poster.webp",
-          "alt": "Inside one of the park’s optical-illusion attractions."
+          "type": "video",
+          "alt": "Inside one of the park’s optical-illusion attractions.",
+          "poster": "/media/dago-dreampark-film-1-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/dago-dreampark-film-2.mp4",
-          "poster": "/media/dago-dreampark-film-2-poster.webp",
-          "alt": "Visitors follow a tree-lined path through the park."
-        },
-        {
           "type": "video",
-          "src": "/media/dago-dreampark-film-3.mp4",
-          "poster": "/media/dago-dreampark-film-3-poster.webp",
-          "alt": "A visitor explores an outdoor attraction."
+          "alt": "Visitors follow a tree-lined path through the park.",
+          "poster": "/media/dago-dreampark-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/dago-dreampark-film-3.mp4",
+          "type": "video",
+          "alt": "A visitor explores an outdoor attraction.",
+          "poster": "/media/dago-dreampark-film-3-poster.webp"
+        },
+        {
           "src": "/media/dago-dreampark-c22.webp",
+          "type": "image",
           "alt": "A reel featuring one of the park’s attractions."
         },
         {
-          "type": "image",
           "src": "/media/dago-dreampark-c26.webp",
+          "type": "image",
           "alt": "A visitor reel filmed on the park grounds."
         }
       ]
     },
     {
       "id": "hair-styling",
-      "title": "Kitanara · Beauty & Fashion",
       "category": "creator",
-      "focus": "Agency content · Tutorials",
+      "title": "Kitanara · Beauty & Fashion",
       "summary": "For Kitanara’s own TikTok channel, I planned and edited beauty and fashion videos. The series includes the hair-styling tutorial previously featured here, alongside short trend-led pieces.",
+      "focus": "Content Creator",
       "result": "The original portfolio reports more than 10,000 views per video.",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0LJ1kqNYX05k4s",
       "cover": "/media/hair-styling.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/styling-film.mp4",
-          "poster": "/media/styling-film-poster.webp",
-          "alt": "A hair tutorial presented to camera."
+          "type": "video",
+          "alt": "A hair tutorial presented to camera.",
+          "poster": "/media/styling-film-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/hair-styling-film-2.mp4",
-          "poster": "/media/hair-styling-film-2-poster.webp",
-          "alt": "A hair and beauty trend presented to camera."
-        },
-        {
           "type": "video",
-          "src": "/media/hair-styling-film-3.mp4",
-          "poster": "/media/hair-styling-film-3-poster.webp",
-          "alt": "A short beauty edit with an on-screen question."
+          "alt": "A hair and beauty trend presented to camera.",
+          "poster": "/media/hair-styling-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/hair-styling-film-3.mp4",
+          "type": "video",
+          "alt": "A short beauty edit with an on-screen question.",
+          "poster": "/media/hair-styling-film-3-poster.webp"
+        },
+        {
           "src": "/media/hair-styling-c12.webp",
+          "type": "image",
           "alt": "A Kitanara hair trend with its archived view count."
         },
         {
-          "type": "image",
           "src": "/media/hair-styling-c83.webp",
+          "type": "image",
           "alt": "A Korean-inspired hairstyle reel."
         }
       ]
     },
     {
       "id": "nutrimart",
-      "title": "Nutrimart",
       "category": "creator",
-      "focus": "Wellness · Branded video",
+      "title": "Nutrimart",
       "summary": "Working through Kitanara, I created short-form video for Nutrimart, an Indonesian nutrition retailer. The project pairs a consumer-facing video with the shop account where the brand publishes its content.",
-      "result": "",
+      "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBJgFpwkH2n7LvxP",
       "cover": "/media/nutrimart-film-1-poster.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/nutrimart-film-1.mp4",
-          "poster": "/media/nutrimart-film-1-poster.webp",
-          "alt": "A short nutrition-themed video for Nutrimart."
+          "type": "video",
+          "alt": "A short nutrition-themed video for Nutrimart.",
+          "poster": "/media/nutrimart-film-1-poster.webp"
         },
         {
-          "type": "image",
           "src": "/media/nutrimart-c27.webp",
+          "type": "image",
           "alt": "Nutrimart Official Store on TikTok."
         }
       ]
     },
     {
       "id": "kuddles-baby",
-      "title": "Kuddles Baby",
       "category": "creator",
-      "focus": "Family · Product video",
+      "title": "Kuddles Baby",
       "summary": "Through Kitanara, I planned, created and edited videos for Kuddles Baby. On-camera product introductions sit alongside family scenes to show how the products fit into daily routines.",
-      "result": "",
+      "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBBGhwvCTv9HJJ1V",
       "cover": "/media/kuddles-baby-c37.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/kuddles-baby-film-1.mp4",
-          "poster": "/media/kuddles-baby-film-1-poster.webp",
-          "alt": "A presenter introduces a selection of baby products."
+          "type": "video",
+          "alt": "A presenter introduces a selection of baby products.",
+          "poster": "/media/kuddles-baby-film-1-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/kuddles-baby-film-2.mp4",
-          "poster": "/media/kuddles-baby-film-2-poster.webp",
-          "alt": "A family scene in black and white."
-        },
-        {
           "type": "video",
-          "src": "/media/kuddles-baby-film-3.mp4",
-          "poster": "/media/kuddles-baby-film-3-poster.webp",
-          "alt": "A child models a red T-shirt."
+          "alt": "A family scene in black and white.",
+          "poster": "/media/kuddles-baby-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/kuddles-baby-film-3.mp4",
+          "type": "video",
+          "alt": "A child models a red T-shirt.",
+          "poster": "/media/kuddles-baby-film-3-poster.webp"
+        },
+        {
           "src": "/media/kuddles-baby-c55.webp",
+          "type": "image",
           "alt": "A Kuddles Baby product featured in a social reel."
         },
         {
-          "type": "image",
           "src": "/media/kuddles-baby-c37.webp",
+          "type": "image",
           "alt": "An on-camera introduction to the baby care range."
         }
       ]
     },
     {
       "id": "kota-laundry",
-      "title": "Kota Laundry",
       "category": "creator",
-      "focus": "Service business · Video editing",
+      "title": "Kota Laundry",
       "summary": "I edited social video for this Korean-style self-service laundry in collaboration with Kitanara. The clips introduce the space and walk first-time customers through the machines and wash process.",
-      "result": "",
+      "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PBCYS68Lk4dVs4Mn",
       "cover": "/media/kota-laundry-c21.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/kota-laundry-film-1.mp4",
-          "poster": "/media/kota-laundry-film-1-poster.webp",
-          "alt": "Introducing the self-service laundry."
+          "type": "video",
+          "alt": "Introducing the self-service laundry.",
+          "poster": "/media/kota-laundry-film-1-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/kota-laundry-film-2.mp4",
-          "poster": "/media/kota-laundry-film-2-poster.webp",
-          "alt": "A tour of the self-service laundry."
-        },
-        {
           "type": "video",
-          "src": "/media/kota-laundry-film-3.mp4",
-          "poster": "/media/kota-laundry-film-3-poster.webp",
-          "alt": "A walkthrough of the laundry process."
+          "alt": "A tour of the self-service laundry.",
+          "poster": "/media/kota-laundry-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/kota-laundry-film-3.mp4",
+          "type": "video",
+          "alt": "A walkthrough of the laundry process.",
+          "poster": "/media/kota-laundry-film-3-poster.webp"
+        },
+        {
           "src": "/media/kota-laundry-c21.webp",
+          "type": "image",
           "alt": "A presenter introduces the self-service laundry."
         },
         {
-          "type": "image",
           "src": "/media/kota-laundry-c66.webp",
+          "type": "image",
           "alt": "A walkthrough of the payment and washing process."
         }
       ]
     },
     {
       "id": "kira-beauty",
-      "title": "Kira Beauty",
       "category": "creator",
-      "focus": "Skincare · Content production",
+      "title": "Kira Beauty",
       "summary": "I created and edited skincare videos for Kira Beauty through Kitanara. The selection moves between product introductions, outdoor footage and a direct-to-camera skin-refresh demonstration.",
-      "result": "",
+      "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PB97FjRSncN28qcf",
       "cover": "/media/kira-beauty-film-1-poster.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/kira-beauty-film-1.mp4",
-          "poster": "/media/kira-beauty-film-1-poster.webp",
-          "alt": "Gabriela introduces a skincare product on camera."
+          "type": "video",
+          "alt": "Gabriela introduces a skincare product on camera.",
+          "poster": "/media/kira-beauty-film-1-poster.webp"
         },
         {
-          "type": "video",
           "src": "/media/kira-beauty-film-2.mp4",
-          "poster": "/media/kira-beauty-film-2-poster.webp",
-          "alt": "An on-camera skincare demonstration."
-        },
-        {
           "type": "video",
-          "src": "/media/kira-beauty-film-3.mp4",
-          "poster": "/media/kira-beauty-film-3-poster.webp",
-          "alt": "A skincare reel filmed outdoors."
+          "alt": "An on-camera skincare demonstration.",
+          "poster": "/media/kira-beauty-film-2-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/kira-beauty-film-3.mp4",
+          "type": "video",
+          "alt": "A skincare reel filmed outdoors.",
+          "poster": "/media/kira-beauty-film-3-poster.webp"
+        },
+        {
           "src": "/media/kira-beauty-c32.webp",
+          "type": "image",
           "alt": "Kira Beauty’s Instagram profile."
         }
       ]
     },
     {
       "id": "intresse",
-      "title": "Intresse",
       "category": "creator",
-      "focus": "Fashion · Video editing",
+      "title": "Intresse",
       "summary": "Through Kitanara, I edited social video for the clothing label Intresse. These short pieces use outfit combinations, colour tips and shopping-centre footage for TikTok.",
-      "result": "",
+      "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0W0TyCsNS9MgJs",
       "cover": "/media/intresse-film-1-poster.webp",
       "media": [
         {
-          "type": "video",
           "src": "/media/intresse-film-1.mp4",
-          "poster": "/media/intresse-film-1-poster.webp",
-          "alt": "A guide to coordinating clothing colours."
-        },
-        {
           "type": "video",
-          "src": "/media/intresse-film-2.mp4",
-          "poster": "/media/intresse-film-2-poster.webp",
-          "alt": "A fashion edit filmed inside a shopping centre."
+          "alt": "A guide to coordinating clothing colours.",
+          "poster": "/media/intresse-film-1-poster.webp"
         },
         {
-          "type": "image",
+          "src": "/media/intresse-film-2.mp4",
+          "type": "video",
+          "alt": "A fashion edit filmed inside a shopping centre.",
+          "poster": "/media/intresse-film-2-poster.webp"
+        },
+        {
           "src": "/media/intresse-c19.webp",
+          "type": "image",
           "alt": "Intresse’s TikTok account."
         }
       ]
     },
     {
-      "id": "brand-partnerships",
-      "title": "Endorsements & Royelle Boutique",
-      "category": "creator",
-      "focus": "Creator partnerships",
-      "summary": "My personal channels led to collaborations with BonCabe, Gojek, Azarine, Jacquelle, Realfood, Derma Express and Dermies. As a Royelle Boutique ambassador, I also shared stories about self-acceptance.",
-      "result": "At the time of the creator portfolio, my personal audience included 19,000 Instagram followers and 7,000 on TikTok.",
-      "source": "https://giraffe-f97g14.my.canva.site/#PBl51cnxxFP74Csb",
-      "cover": "/media/brand-partnerships-c65.webp",
-      "media": [
-        {
-          "type": "image",
-          "src": "/media/brand-partnerships-c65.webp",
-          "alt": "Gabriela on location for a dining feature."
-        },
-        {
-          "type": "image",
-          "src": "/media/brand-partnerships-c79.webp",
-          "alt": "Royelle Boutique’s ambassador welcome."
-        },
-        {
-          "type": "image",
-          "src": "/media/brand-partnerships-c5.webp",
-          "alt": "Gabriela at a branded content shoot."
-        }
-      ]
-    },
-    {
       "id": "cara-bahagia",
-      "title": "Yotari Kezia · Cara Bahagia",
       "category": "creator",
-      "focus": "Music video · On-screen talent",
+      "title": "Yotari Kezia",
       "summary": "I appeared in the alternate-version music video for Yotari Kezia’s “Cara Bahagia”. My contribution was on camera, telling a personal story about finding happiness through difficult experiences.",
-      "result": "",
+      "focus": "Music video",
       "source": "https://youtu.be/1s_YFdmL5eQ",
       "cover": "/media/cara-bahagia-c25.webp",
       "media": [
         {
-          "type": "image",
           "src": "/media/cara-bahagia-c25.webp",
+          "type": "image",
           "alt": "Gabriela’s appearance in the official music video on YouTube."
         }
       ]
     },
     {
       "id": "little-treasures",
-      "title": "Little Treasures Therapy",
       "category": "social",
+      "title": "Little Treasures Therapy",
       "summary": "I developed and delivered a parent education content plan for this Australian children’s occupational therapy practice. Illustrated posts explain emotional regulation, confidence and everyday family routines.",
+      "focus": "Social strategy · Parent education",
+      "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBbcMpLpXVhTZ0p0",
       "cover": "/media/little-treasures-feed.webp",
       "media": [
         {
@@ -1078,16 +1044,14 @@
           "type": "image",
           "alt": "A second selection of posts on confidence, kindness, and family life."
         }
-      ],
-      "focus": "Social strategy · Parent education",
-      "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBbcMpLpXVhTZ0p0"
+      ]
     },
     {
       "id": "ciputra-resort-svana",
-      "title": "Ciputra Resort Svana",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Ciputra Resort Svana",
       "summary": "A photography collection of living spaces, bedrooms and pool views at Ciputra Resort Svana. Room views and architectural details are presented together.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/ciputra-resort-svana",
       "cover": "/media/ciputra-resort-svana-01.webp",
@@ -1151,13 +1115,13 @@
     },
     {
       "id": "the-hut-hut",
-      "title": "The Hut Hut Uluwatu",
       "category": "photo",
-      "alsoIn": "social",
-      "focus": "Photography · Nelens",
+      "title": "The Hut Hut Uluwatu",
       "summary": "Photography of The Hut Hut’s rooms, poolside spaces and breakfast. The work also includes Instagram posts, Stories and direct-message handling. Nelens also created early Instagram and TikTok content for the property.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/the-hut-hut",
+      "alsoIn": "social",
       "cover": "/media/the-hut-hut-01.webp",
       "media": [
         {
@@ -1209,10 +1173,10 @@
     },
     {
       "id": "xcite-gym",
-      "title": "Xcite Gym",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Xcite Gym",
       "summary": "A photography collection showing the equipment, interiors and surroundings of Xcite Gym. Wide views of the training spaces sit alongside closer details and a view of the golf range.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/xcite-gym",
       "cover": "/media/xcite-gym-01.webp",
@@ -1271,10 +1235,10 @@
     },
     {
       "id": "cascade-collection-villas",
-      "title": "Cascade Collection Villas",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Cascade Collection Villas",
       "summary": "A photography collection of Cascade Collection Villas, featuring its pool courtyard, bright living and dining areas, bedroom views and bathroom details. The ten-image selection also includes shaded outdoor seating and an upper terrace.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/cascade-collection-villas",
       "cover": "/media/cascade-collection-villas-01.webp",
@@ -1333,10 +1297,10 @@
     },
     {
       "id": "kedai-nol",
-      "title": "Kedai Nol",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Kedai Nol",
       "summary": "A photography collection of Kedai Nol café, from outdoor seating and rice-field views to coffee, cold drinks and snacks. The ten-image selection combines a sense of place with closer food and drink details.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/kedai-nol",
       "cover": "/media/kedai-nol-01.webp",
@@ -1395,10 +1359,10 @@
     },
     {
       "id": "de-la-vega-cafe",
-      "title": "De La Vega Cafe",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "De La Vega Cafe",
       "summary": "A photography collection of De La Vega Cafe, pairing its colourful interiors and planted outdoor corners with cakes and drinks. Ten images move between the café setting, small details and close food compositions.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/de-la-vega-cafe",
       "cover": "/media/de-la-vega-cafe-01.webp",
@@ -1457,10 +1421,10 @@
     },
     {
       "id": "gracie-efata-house",
-      "title": "Gracie Efata House",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Gracie Efata House",
       "summary": "Photography of bedrooms, shared spaces and building details at Gracie & Efata House. The selection brings together wider room views and details of the property.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/gracie-efata-house",
       "cover": "/media/gracie-efata-house-01.webp",
@@ -1519,10 +1483,10 @@
     },
     {
       "id": "white-penny",
-      "title": "White Penny",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "White Penny",
       "summary": "Photography of White Penny’s rooms, poolside spaces and dining. The collection includes interiors, tropical planting and food beside the pool.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/white-penny",
       "cover": "/media/white-penny-01.webp",
@@ -1586,10 +1550,10 @@
     },
     {
       "id": "bali-paradise-suites",
-      "title": "Bali Paradise Suites",
       "category": "photo",
-      "focus": "Photography · Nelens",
+      "title": "Bali Paradise Suites",
       "summary": "A photography collection of pool courtyards, bedrooms and bathrooms at Bali Paradise Suites. The images show the accommodation through its shared spaces and room details.",
+      "focus": "Photography · Nelens",
       "result": "Photography collection by Nelens.",
       "source": "https://nelens.id/en/work/bali-paradise-suites",
       "cover": "/media/bali-paradise-suites-01.webp",
@@ -1646,5 +1610,6 @@
         }
       ]
     }
-  ]
+  ],
+  "serviceCopy": {}
 }
