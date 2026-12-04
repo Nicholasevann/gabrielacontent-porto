@@ -1,0 +1,173 @@
+import type { Profile } from '@/lib/cms-model';
+
+export function Hero({ p }: { p: Profile }) {
+  return (
+    <section className="hero shell">
+      <div className="hero-copy">
+        <div className="eyebrow">
+          <i />
+          Content Creator
+        </div>
+        <h1>
+          {p.headline}
+          <br />
+          <em>{p.emphasis}</em>
+        </h1>
+        <p>{p.intro}</p>
+        <div className="hero-actions">
+          <a className="btn" href="#portfolio">
+            Explore my work
+          </a>
+          <a
+            className="btn secondary"
+            href="https://nelens.id/en"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit My Agency <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <div className="collage">
+        <div className="striped-mat" aria-hidden="true" />
+        <figure className="portrait-print">
+          <img src={p.aboutImage} alt={p.name} fetchPriority="high" />
+          <figcaption>{p.name}</figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
+export function Clients({ p }: { p: Profile }) {
+  return (
+    <section id="clients" className="clients-band">
+      <div className="shell page-section">
+        <h2>
+          Clients & <em>collaborations.</em>
+        </h2>
+        <p className="section-copy">
+          I edit beauty tutorials for creators and produce short films for
+          brands. My work includes Haley Kim’s TikTok launch, Unilever’s
+          CleanTok campaign and collaborations through Kitanara.
+        </p>
+        <div className="client-panels">
+          <figure>
+            <img
+              src="/media/agency-brands.webp"
+              loading="lazy"
+              alt="Kitanara, Kuddles Baby, Kira Beauty, Unilever, Lukumades, Nutrimart, Kota Laundry, Intresse, Dago Dreampark and Rootsy."
+            />
+            <figcaption>Brand collaborations</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/media/brand-partners.webp"
+              loading="lazy"
+              alt="Selected partners including Royelle Boutique, Derma Express, Eiger, Mixue, Jacquelle, Mizzu and Gojek."
+            />
+            <figcaption>Partnerships &amp; endorsements</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/media/brand-endorsements.webp"
+              loading="lazy"
+              alt="Endorsement partners including BonCabe, Azarine, Scarlett, Miranda and Dermies."
+            />
+            <figcaption>More creator partnerships</figcaption>
+          </figure>
+        </div>
+        <p className="section-copy client-note">
+          As a Royelle Boutique ambassador, I shared stories about
+          self-acceptance. Other partnerships include BonCabe, Realfood,
+          Azarine and Dermies. I also appeared in Yotari Kezia’s music video
+          for “Cara Bahagia”.
+        </p>
+        <h3 className="subhead">Client feedback</h3>
+        {p.feedback && <p className="section-copy">{p.feedback}</p>}
+        <div className="quote-grid">
+          <figure>
+            <blockquote>
+              “I really want to continue our collaboration for long-term”
+            </blockquote>
+            <figcaption>Haley Kim · TikTok content</figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              “I will continue our collaboration in the coming months”
+            </blockquote>
+            <figcaption>Sleepfolio · Social content</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function About({ p }: { p: Profile }) {
+  return (
+    <section id="about" className="about-band">
+      <div className="shell page-section creator-bio">
+        <div>
+        <p className="eyebrow">About</p>
+        <h2>
+          Meet <em>{p.name.split(' ')[0]}.</em>
+        </h2>
+        <p className="section-copy">{p.about}</p>
+        <p className="location">{p.location}</p>
+        <h3 className="subhead">Why work with me?</h3>
+        <p className="section-copy">
+          I can take a brief from script to screen, or step in for a single
+          edit. For Haley Kim, I planned and edited a new TikTok channel. At
+          Dago Dreampark, I filmed on location and trained the in-house content
+          team.
+        </p>
+        {p.toolkit && <p className="section-copy">{p.toolkit}</p>}
+      </div>
+      {!!p.metrics?.length && (
+        <div className="bio-results">
+          <h3 className="subhead">Achievements</h3>
+          <dl className="achievement-grid">
+            {p.metrics.map((metric, i) => (
+              <div key={i}>
+                <dt>{metric.label}</dt>
+                <dd>{metric.value}</dd>
+              </div>
+            ))}
+          </dl>
+          {p.experience && <p>{p.experience}</p>}
+        </div>
+      )}
+      </div>
+    </section>
+  );
+}
+
+export function Footer({ p }: { p: Profile }) {
+  return (
+    <footer>
+      <div className="shell footer-bottom">
+        <span>
+          © {new Date().getFullYear()} {p.name}
+        </span>
+        <div className="contact-channels">
+          {(
+            [
+              ['Instagram', p.instagram],
+              ['TikTok', p.tiktok],
+              ['LinkedIn', p.linkedin],
+              ['WhatsApp', p.whatsapp],
+            ] as const
+          ).map(([name, url]) =>
+            url ? (
+              <a href={url} key={name}>
+                {name}
+              </a>
+            ) : null,
+          )}
+          <a href="/admin">Admin</a>
+        </div>
+      </div>
+    </footer>
+  );
+}

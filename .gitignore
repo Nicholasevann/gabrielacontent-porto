@@ -1,0 +1,8 @@
+node_modules/
+.next/
+content-data/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
