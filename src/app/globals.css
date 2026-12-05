@@ -14,6 +14,7 @@
   --line: #d6c9b9;
   --serif: Georgia, 'Times New Roman', serif;
   --sans: Geist, Arial, sans-serif;
+  --mast-height: 79px;
 }
 * {
   box-sizing: border-box;
@@ -21,6 +22,9 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 24px;
+}
+html:has(.mast) {
+  scroll-padding-top: calc(var(--mast-height) + 25px);
 }
 body {
   background: var(--paper);
@@ -94,10 +98,14 @@ a {
   margin-inline: auto;
 }
 .mast {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
 .mast-inner {
-  height: 79px;
+  height: var(--mast-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -569,8 +577,8 @@ dialog::backdrop {
   }
 }
 @media (max-width: 650px) {
-  .mast-inner {
-    height: 62px;
+  :root {
+    --mast-height: 62px;
   }
   .wordmark svg {
     width: 25px;
@@ -593,9 +601,11 @@ dialog::backdrop {
     flex-direction: column;
     align-items: stretch;
     position: absolute;
-    top: 62px;
+    top: 100%;
     left: 0;
     right: 0;
+    max-height: calc(100dvh - var(--mast-height));
+    overflow-y: auto;
     background: var(--paper);
     z-index: 5;
     padding: 20px 5%;

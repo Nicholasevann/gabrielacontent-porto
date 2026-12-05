@@ -7,9 +7,14 @@ export function Header({ name }: { name: string }) {
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   return (
-    <header className="mast" id="top">
+    <header className="mast">
       <div className="shell mast-inner">
-        <a className="wordmark" href="#top" aria-label={name + ' home'}>
+        <a
+          className="wordmark"
+          href="#top"
+          aria-label={name + ' home'}
+          onClick={() => setOpen(false)}
+        >
           <Flower />
           {name}
         </a>

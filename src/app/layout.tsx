@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body cz-shortcut-listen="true">
+      <body id="top" cz-shortcut-listen="true">
         <a className="skip" href="#main">
           Skip to content
         </a>
