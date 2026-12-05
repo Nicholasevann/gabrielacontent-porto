@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import type { Project } from '@/lib/cms-model';
+import { socialSource } from '@/lib/social-post';
 import Gallery from './Gallery';
 import { Icon } from './Marks';
 import { usePortfolioLimit } from './usePortfolioLimit';
@@ -35,6 +36,7 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
   const [project, setProject] = useState<Project | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const defaultLimit = usePortfolioLimit();
+  const original = socialSource(project?.source ?? '');
 
   const visible =
     filter === 'All'
@@ -112,9 +114,13 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
               aria-haspopup="dialog"
               onClick={() => setProject(p)}
             >
-              <span className="card-image">
+              <span className={'card-image' + (p.cover === '/media/pick-cara-bahagia.webp' ? ' music-cover' : '')}>
                 <img src={p.cover} alt="" loading="lazy" />
-                {p.media.some((m) => m.type === 'video') && (
+                {p.cover === '/media/pick-cara-bahagia.webp' && (
+                  <span aria-hidden="true">Cara Bahagia</span>
+                )}
+                {(p.media.some((m) => m.type === 'video') ||
+                  socialSource(p.source ?? '')?.format === 'Instagram Reels') && (
                   <span className="play-label">
                     <Icon name="play" size={17} />
                   </span>
@@ -177,12 +183,21 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Original project ↗
+                    {original?.format === 'Instagram Reels' ? 'Open on Instagram' : 'Original project'} ↗
                   </a>
                 )}
               </div>
               {project.media.length ? (
                 <Gallery media={project.media} title={project.title} />
+              ) : original?.embed ? (
+                <div className="social-frame inhouse-reel">
+                  <iframe
+                    title={project.title}
+                    src={original.embed}
+                    allow="autoplay; encrypted-media; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
               ) : (
                 <img src={project.cover} alt={project.title} />
               )}

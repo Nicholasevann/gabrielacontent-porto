@@ -24,7 +24,7 @@ export function Hero({ p }: { p: Profile }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Visit My Agency <span aria-hidden="true">↗</span>
+            Agency Portfolio <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
@@ -117,15 +117,16 @@ export function About({ p }: { p: Profile }) {
         <p className="location">{p.location}</p>
         <h3 className="subhead">Why work with me?</h3>
         <p className="section-copy">
-          I can take a brief from script to screen, or step in for a single
-          edit. For Haley Kim, I planned and edited a new TikTok channel. At
-          Dago Dreampark, I filmed on location and trained the in-house content
-          team.
+          You work directly with me on the script, shoot and edit. If your
+          campaign also needs property photography or a full production crew,
+          I bring in my team at Nelens and stay your point of contact.
         </p>
+        <a className="text-link" href="https://nelens.id/en" target="_blank" rel="noopener noreferrer">
+          Agency Portfolio ↗
+        </a>
         {p.toolkit && <p className="section-copy">{p.toolkit}</p>}
       </div>
-      {!!p.metrics?.length && (
-        <div className="bio-results">
+        {!!p.metrics?.length && <div className="bio-results">
           <h3 className="subhead">Achievements</h3>
           <dl className="achievement-grid">
             {p.metrics.map((metric, i) => (
@@ -136,8 +137,7 @@ export function About({ p }: { p: Profile }) {
             ))}
           </dl>
           {p.experience && <p>{p.experience}</p>}
-        </div>
-      )}
+        </div>}
       </div>
     </section>
   );
@@ -165,7 +165,6 @@ export function Footer({ p }: { p: Profile }) {
               </a>
             ) : null,
           )}
-          <a href="/admin">Admin</a>
         </div>
       </div>
     </footer>

@@ -22,7 +22,7 @@ export default async function Enquiries() {
         <h1>Project enquiries</h1>
       </div>
       {enquiries.length === 0 && (
-        <p>New enquiries from the contact form will appear here.</p>
+        <p>No archived enquiries. New enquiries go directly to your email or WhatsApp.</p>
       )}
       {enquiries.map((item, i) => (
         <article key={i}>

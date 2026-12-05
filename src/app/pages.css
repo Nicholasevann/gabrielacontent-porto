@@ -52,6 +52,7 @@
   margin: 1.6rem 0;
 }
 .achievement-grid div {
+  container-type: inline-size;
   border-top: 1px solid var(--line);
   padding-top: 0.7rem;
   display: flex;
@@ -63,6 +64,7 @@
 }
 .achievement-grid dd {
   font: 400 clamp(2.5rem, 5vw, 4.6rem)/1.1 var(--serif);
+  font-size: min(25cqi, 4.6rem);
   letter-spacing: -0.05em;
   margin: 0;
 }
@@ -139,9 +141,29 @@
 }
 .card-image {
   display: block;
+  aspect-ratio: 4 / 5;
+}
+.card-image.music-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7%;
+  padding: 6%;
+  background: #f8e9ed;
+  color: #643543;
+  text-align: center;
+  font: italic clamp(1.25rem, 2.7vw, 2.4rem) var(--serif);
+}
+.music-cover img {
+  height: auto;
 }
 .card-title {
+  overflow-wrap: anywhere;
   font-family: var(--serif);
+}
+.inhouse-reel {
+  max-width: 440px;
+  margin-inline: auto;
 }
 .nav a:not(.nav-contact),
 .text-link,
@@ -359,7 +381,7 @@ body:has(.project-dialog[open]) {
   display: block;
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4 / 4.5;
+  aspect-ratio: 4 / 5;
   background: #eee6d8;
   border: 1px solid #cabeae8a;
 }

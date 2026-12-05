@@ -4,31 +4,31 @@
     "email": "bebyisabell@gmail.com",
     "location": "Bali, Indonesia",
     "intro": "I plan, film and edit short-form video for brands and creators, from beauty tutorials to on-location product stories.",
-    "about": "I am a Bali-based content creator and video editor. Since 2020, I have helped brands and creators bring their ideas to Reels and TikTok. I enjoy working on both sides of the camera, turning a brief into a script, a shoot and an edit that feels right for the audience.",
+    "about": "I’m a content creator and video editor based in Bali. Since 2020, I’ve worked on both sides of the camera, writing scripts, filming and editing for brands and creators. I also own and run Nelens, a creative agency where my team and I produce photography and films for hospitality, property and lifestyle brands.",
     "hero": "/media/hero.webp",
     "detail": "/media/rootsy-picnic.webp",
     "aboutImage": "/media/about.webp",
     "headline": "Stories with",
     "emphasis": "perspective.",
-    "experience": "Figures from my wider client portfolio at the time of reporting.",
+    "experience": "These figures cover my work across client accounts and my own channels. The galleries below feature selected projects and posts.",
     "toolkit": "I use CapCut for short-form edits and Photoshop, Illustrator, Canva and Figma for supporting graphics.",
     "feedback": "Clients highlighted responsive communication, attention to detail and openness to feedback.",
     "metrics": [
       {
-        "value": "28M",
-        "label": "Client video views"
+        "value": "100K+",
+        "label": "Followers gained"
       },
       {
-        "value": "1.2M",
-        "label": "Combined client following"
+        "value": "1M+",
+        "label": "Accounts reached"
       },
       {
         "value": "50+",
-        "label": "Clients"
+        "label": "Projects completed"
       },
       {
-        "value": "100+",
-        "label": "Completed projects"
+        "value": "50+",
+        "label": "Instagram & TikTok posts"
       }
     ],
     "instagram": "https://www.instagram.com/gabriela.dominiquee/",
@@ -45,7 +45,7 @@
       "focus": "Creative Producer",
       "result": "The new account grew from zero to over 60,000 followers in six months.",
       "source": "https://giraffe-f97g14.my.canva.site/#PBMyTs8wKz73B4QV",
-      "cover": "/media/haley-kim-film-1-poster.webp",
+      "cover": "/media/pick-haley-kim.webp",
       "media": [
         {
           "src": "/media/haley-kim-film-1.mp4",
@@ -183,7 +183,7 @@
       "summary": "Through the Upwork Plus Talent Cloud, I produced home-organisation and cleaning demonstrations for Unilever’s CleanTok campaign. Cleanipedia published the videos on its Indonesian TikTok account.",
       "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PB7mNWFCx9JXjn1d",
-      "cover": "/media/unilever-film-1-poster.webp",
+      "cover": "/media/pick-unilever.webp",
       "media": [
         {
           "src": "/media/unilever-film-1.mp4",
@@ -280,7 +280,7 @@
       "result": "From 7 to 31 July, Instagram recorded 8,194 accounts reached and 13,642 impressions. A separate reel reached 16,867 accounts.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBLdY6Chyhb0qzGH",
       "alsoIn": "creator",
-      "cover": "/media/sleepfolio-cover.webp",
+      "cover": "/media/pick-sleepfolio.webp",
       "media": [
         {
           "src": "/media/sleepfolio-feed.webp",
@@ -323,6 +323,46 @@
       ]
     },
     {
+      "id": "lawangkala",
+      "category": "creator",
+      "title": "Lawangkala Resort Ubud · Slow Mornings",
+      "summary": "A quiet morning unfolds from the bedroom to the private pool. Wide shots of the villa alternate with close-ups of the details a guest notices along the way.",
+      "focus": "Creative Producer",
+      "source": "https://www.instagram.com/reel/DUxHhOliOM5/",
+      "cover": "/media/pick-lawangkala.webp",
+      "media": []
+    },
+    {
+      "id": "fat-oppa",
+      "category": "creator",
+      "title": "Fat Oppa · Korean BBQ on a Budget",
+      "summary": "An on-camera menu introduction opens with a question about eating out at the end of the month, then cuts to the meal at the table.",
+      "focus": "Content Creator",
+      "source": "https://www.instagram.com/reel/ClV6448BwsO/",
+      "cover": "/media/pick-fat-oppa.webp",
+      "media": []
+    },
+    {
+      "id": "little-heroes",
+      "category": "creator",
+      "title": "Little Heroes · Sticker Kit Demo",
+      "summary": "A hands-on guide to visual learning kits for parents. Close-ups show the stickers and activity cards used to build everyday routines.",
+      "focus": "Content Creator",
+      "source": "https://www.instagram.com/reel/DNUc-iuxer_/",
+      "cover": "/media/pick-little-heroes.webp",
+      "media": []
+    },
+    {
+      "id": "little-noona",
+      "category": "creator",
+      "title": "Little Noona Coffee · From Feed to First Sip",
+      "summary": "A quick transition takes the viewer from spotting a drink on a phone to holding it at the café. The cuts follow the beat.",
+      "focus": "Content Creator",
+      "source": "https://www.instagram.com/reel/Cn2__3sBO43/",
+      "cover": "/media/pick-little-noona.webp",
+      "media": []
+    },
+    {
       "id": "rednex",
       "category": "social",
       "title": "Rednex",
@@ -356,7 +396,7 @@
       "summary": "Through Kitanara, I planned, shot and edited social video for Rootsy. A picnic film presents the drinks up close, while presenter-led and weekday lifestyle edits show other ways to introduce the range.",
       "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBpdmKxmn6rkcrD8",
-      "cover": "/media/rootsy-picnic.webp",
+      "cover": "/media/pick-rootsy.webp",
       "media": [
         {
           "src": "/media/rootsy-film.mp4",
@@ -467,7 +507,7 @@
       "summary": "I created magazine layouts and fashion-show story graphics for this Montréal label. The editorial work ranges from a pink cover to interior spreads combining portraits, product recommendations and typography.",
       "focus": "Creative Producer",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBvStdXDwY4ZW2jz",
-      "cover": "/media/divine-silhouette-s84.webp",
+      "cover": "/media/pick-divine-silhouette.webp",
       "media": [
         {
           "src": "/media/divine-silhouette-s84.webp",
@@ -499,7 +539,7 @@
       "focus": "Content Creator",
       "result": "The creator portfolio reports that the videos reached tens of thousands of views.",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0kJflD53r5RnbM",
-      "cover": "/media/dessert-story.webp",
+      "cover": "/media/pick-dessert-edit.webp",
       "media": [
         {
           "src": "/media/dessert-film.mp4",
@@ -770,7 +810,7 @@
       "summary": "I planned, filmed and edited short videos that take visitors through Dago Dreampark’s outdoor attractions. The collaboration also included livestreaming and training the park’s in-house content team.",
       "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBY1tk0CF7sgwdfG",
-      "cover": "/media/dago-dreampark-c22.webp",
+      "cover": "/media/pick-dago-dreampark.webp",
       "media": [
         {
           "src": "/media/dago-dreampark-film-1.mp4",
@@ -810,7 +850,7 @@
       "focus": "Content Creator",
       "result": "The original portfolio reports more than 10,000 views per video.",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0LJ1kqNYX05k4s",
-      "cover": "/media/hair-styling.webp",
+      "cover": "/media/pick-hair-styling.webp",
       "media": [
         {
           "src": "/media/styling-film.mp4",
@@ -849,7 +889,7 @@
       "summary": "Working through Kitanara, I created short-form video for Nutrimart, an Indonesian nutrition retailer. The project pairs a consumer-facing video with the shop account where the brand publishes its content.",
       "focus": "Content Creator",
       "source": "https://giraffe-f97g14.my.canva.site/#PBJgFpwkH2n7LvxP",
-      "cover": "/media/nutrimart-film-1-poster.webp",
+      "cover": "/media/pick-nutrimart.webp",
       "media": [
         {
           "src": "/media/nutrimart-film-1.mp4",
@@ -867,23 +907,23 @@
     {
       "id": "kuddles-baby",
       "category": "creator",
-      "title": "Kuddles Baby",
-      "summary": "Through Kitanara, I planned, created and edited videos for Kuddles Baby. On-camera product introductions sit alongside family scenes to show how the products fit into daily routines.",
+      "title": "Kuddles Baby · Packing for Two",
+      "summary": "A two-character sketch about the work of packing for a family trip. I made this Reel through Kitanara alongside product demonstrations for the baby care range.",
       "focus": "Content Creator",
-      "source": "https://giraffe-f97g14.my.canva.site/#PBBGhwvCTv9HJJ1V",
-      "cover": "/media/kuddles-baby-c37.webp",
+      "source": "https://www.instagram.com/reel/CpJ64enPooH/",
+      "cover": "/media/pick-kuddles-baby.webp",
       "media": [
+        {
+          "src": "/media/kuddles-baby-film-2.mp4",
+          "type": "video",
+          "alt": "A parenting sketch about getting ready for a family trip.",
+          "poster": "/media/pick-kuddles-baby.webp"
+        },
         {
           "src": "/media/kuddles-baby-film-1.mp4",
           "type": "video",
           "alt": "A presenter introduces a selection of baby products.",
           "poster": "/media/kuddles-baby-film-1-poster.webp"
-        },
-        {
-          "src": "/media/kuddles-baby-film-2.mp4",
-          "type": "video",
-          "alt": "A family scene in black and white.",
-          "poster": "/media/kuddles-baby-film-2-poster.webp"
         },
         {
           "src": "/media/kuddles-baby-film-3.mp4",
@@ -910,7 +950,7 @@
       "summary": "I edited social video for this Korean-style self-service laundry in collaboration with Kitanara. The clips introduce the space and walk first-time customers through the machines and wash process.",
       "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PBCYS68Lk4dVs4Mn",
-      "cover": "/media/kota-laundry-c21.webp",
+      "cover": "/media/pick-kota-laundry.webp",
       "media": [
         {
           "src": "/media/kota-laundry-film-1.mp4",
@@ -949,7 +989,7 @@
       "summary": "I created and edited skincare videos for Kira Beauty through Kitanara. The selection moves between product introductions, outdoor footage and a direct-to-camera skin-refresh demonstration.",
       "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PB97FjRSncN28qcf",
-      "cover": "/media/kira-beauty-film-1-poster.webp",
+      "cover": "/media/pick-kira-beauty.webp",
       "media": [
         {
           "src": "/media/kira-beauty-film-1.mp4",
@@ -983,7 +1023,7 @@
       "summary": "Through Kitanara, I edited social video for the clothing label Intresse. These short pieces use outfit combinations, colour tips and shopping-centre footage for TikTok.",
       "focus": "Video Editor",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0W0TyCsNS9MgJs",
-      "cover": "/media/intresse-film-1-poster.webp",
+      "cover": "/media/pick-intresse.webp",
       "media": [
         {
           "src": "/media/intresse-film-1.mp4",
@@ -1011,7 +1051,7 @@
       "summary": "I appeared in the alternate-version music video for Yotari Kezia’s “Cara Bahagia”. My contribution was on camera, telling a personal story about finding happiness through difficult experiences.",
       "focus": "Music video",
       "source": "https://youtu.be/1s_YFdmL5eQ",
-      "cover": "/media/cara-bahagia-c25.webp",
+      "cover": "/media/pick-cara-bahagia.webp",
       "media": [
         {
           "src": "/media/cara-bahagia-c25.webp",

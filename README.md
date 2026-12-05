@@ -17,7 +17,7 @@ On the host computer, open the studio and create a password of at least 12 chara
 
 Each project has a discipline, title, description, cover and gallery. Upload images or MP4 videos, provide a description for each file, and use **Move earlier** or **Move later** to change the order in the portfolio. The homepage features the first three projects tagged Content Creator in either discipline. Visitors can expand the list and view each gallery on the same page. The project URL stays the same when its title changes.
 
-Open **Project enquiries** in the studio to read briefs submitted through the contact form and reply by email. The form stores submissions privately in the enquiries subdirectory of the configured data directory.
+The contact form uses Resend. Set `RESEND_API_KEY`, `CONTACT_FROM` (a sender on your verified domain) and `CONTACT_TO` (the receiving inbox) in the server environment. On Vercel, redeploy after setting them. Never expose the key in a public variable. Visitors enter their name, WhatsApp number and an optional message. The notification includes a link to reply on WhatsApp. Without mail configuration, the form opens a draft the visitor sends from WhatsApp or email. The studio inbox retains older submissions.
 
 ## Content and backups
 

@@ -5,6 +5,7 @@ import ContactForm from '@/components/ContactForm';
 import SocialGallery from '@/components/SocialGallery';
 import { readContent } from '@/lib/cms-store';
 import { creatorService, isCreatorProject } from '@/lib/services';
+import { mailConfigured } from '@/lib/contact-mail';
 
 export const dynamic = 'force-dynamic';
 
@@ -46,14 +47,15 @@ export default function Home() {
           </h2>
           <p>
             Tell me about your brand, the story you want to tell and when you
-            plan to publish.
+            plan to publish. You can book me for a creator collaboration
+            or bring in Nelens, my creative agency, for a larger shoot.
           </p>
           <a className="text-link" href={'mailto:' + profile.email}>
             {profile.email}
           </a>
         </div>
 
-        <ContactForm />
+        <ContactForm canSend={mailConfigured()} whatsapp={profile.whatsapp} email={profile.email} />
       </section>
     </SiteFrame>
   );
