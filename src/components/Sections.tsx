@@ -1,4 +1,39 @@
 import type { Profile } from '@/lib/cms-model';
+import upwork from '../../data/upwork.json';
+
+function UpworkProfile() {
+  return (
+    <section className="upwork-profile" aria-labelledby="upwork-heading">
+      <h4 id="upwork-heading">Upwork Track Record</h4>
+      <dl className="upwork-stats">
+        <div>
+          <dt>Job Success</dt>
+          <dd>{upwork.jobSuccess}%</dd>
+        </div>
+        <div>
+          <dt>Total Earnings</dt>
+          <dd>{upwork.totalEarnings}</dd>
+        </div>
+        <div>
+          <dt>Completed Jobs</dt>
+          <dd>{upwork.completedJobs}</dd>
+        </div>
+        <div>
+          <dt>Hours Worked</dt>
+          <dd>{upwork.hours}</dd>
+        </div>
+      </dl>
+      <a
+        className="btn secondary"
+        href={upwork.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View My Upwork Profile <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+  );
+}
 
 export function Hero({ p }: { p: Profile }) {
   return (
@@ -86,6 +121,22 @@ export function Clients({ p }: { p: Profile }) {
         <h3 className="subhead">Client feedback</h3>
         {p.feedback && <p className="section-copy">{p.feedback}</p>}
         <div className="quote-grid">
+          {upwork.reviews.map((review) => (
+            <figure key={review.project}>
+              <p className="review-stars">
+                <span aria-hidden="true">★★★★★</span> 5.0/5 · Upwork
+              </p>
+              {'paraphrased' in review && review.paraphrased ? (
+                <p className="review-paraphrase">{review.comment}</p>
+              ) : (
+                <blockquote cite={upwork.url}>“{review.comment}”</blockquote>
+              )}
+              <figcaption>
+                {review.project}
+                <small className="review-context">{review.context}</small>
+              </figcaption>
+            </figure>
+          ))}
           <figure>
             <blockquote>
               “I really want to continue our collaboration for long-term”
@@ -99,6 +150,9 @@ export function Clients({ p }: { p: Profile }) {
             <figcaption>Sleepfolio · Social content</figcaption>
           </figure>
         </div>
+        <a className="text-link feedback-source" href={upwork.url} target="_blank" rel="noopener noreferrer">
+          See all reviews on Upwork <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </section>
   );
@@ -126,18 +180,19 @@ export function About({ p }: { p: Profile }) {
         </a>
         {p.toolkit && <p className="section-copy">{p.toolkit}</p>}
       </div>
-        {!!p.metrics?.length && <div className="bio-results">
+        <div className="bio-results">
           <h3 className="subhead">Achievements</h3>
-          <dl className="achievement-grid">
+          {!!p.metrics?.length && <dl className="achievement-grid">
             {p.metrics.map((metric, i) => (
               <div key={i}>
                 <dt>{metric.label}</dt>
                 <dd>{metric.value}</dd>
               </div>
             ))}
-          </dl>
+          </dl>}
           {p.experience && <p>{p.experience}</p>}
-        </div>}
+          <UpworkProfile />
+        </div>
       </div>
     </section>
   );
@@ -156,6 +211,7 @@ export function Footer({ p }: { p: Profile }) {
               ['Instagram', p.instagram],
               ['TikTok', p.tiktok],
               ['LinkedIn', p.linkedin],
+              ['Upwork', upwork.url],
               ['WhatsApp', p.whatsapp],
             ] as const
           ).map(([name, url]) =>

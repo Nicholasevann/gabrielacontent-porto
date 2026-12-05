@@ -1,16 +1,16 @@
 {
   "profile": {
     "name": "Gabriela Isabell",
-    "email": "bebyisabell@gmail.com",
+    "email": "gabrielaisabell.official@gmail.com",
     "location": "Bali, Indonesia",
     "intro": "I plan, film and edit short-form video for brands and creators, from beauty tutorials to on-location product stories.",
-    "about": "I’m a content creator and video editor based in Bali. Since 2020, I’ve worked on both sides of the camera, writing scripts, filming and editing for brands and creators. I also own and run Nelens, a creative agency where my team and I produce photography and films for hospitality, property and lifestyle brands.",
+    "about": "I’m a content creator and video editor based in Bali. Since 2019, I’ve worked on both sides of the camera, writing scripts, filming and editing for brands and creators. I also own and run Nelens, a creative agency where my team and I produce photography and films for hospitality, property and lifestyle brands.",
     "hero": "/media/hero.webp",
     "detail": "/media/rootsy-picnic.webp",
     "aboutImage": "/media/about.webp",
     "headline": "Stories with",
     "emphasis": "perspective.",
-    "experience": "These figures cover my work across client accounts and my own channels.",
+    "experience": "These figures reflect my work across client accounts and my own channels.",
     "toolkit": "I use CapCut for short-form edits and Photoshop, Illustrator, Canva and Figma for supporting graphics.",
     "feedback": "Clients highlighted responsive communication, attention to detail and openness to feedback.",
     "metrics": [
@@ -19,16 +19,16 @@
         "label": "Followers gained across accounts"
       },
       {
-        "value": "1M+",
+        "value": "2M+",
         "label": "Cumulative account reach"
       },
       {
-        "value": "50+",
+        "value": "100+",
         "label": "Projects completed"
       },
       {
-        "value": "50+",
-        "label": "Instagram & TikTok posts"
+        "value": "IDR 1B+",
+        "label": "Client revenue milestone"
       }
     ],
     "instagram": "https://www.instagram.com/gabriela.dominiquee/",
@@ -504,9 +504,9 @@
       "id": "divine-silhouette",
       "category": "creator",
       "title": "Divine Silhouette",
-      "summary": "I created magazine layouts and fashion-show story graphics for this Montréal label. The editorial work ranges from a pink cover to interior spreads combining portraits, product recommendations and typography.",
+      "summary": "I created magazine layouts and fashion-show story graphics for this Montréal label. The editorial work ranges from a pink cover to interior spreads combining portraits, product recommendations and typography. The portfolio also includes a branded self-care graphic published on Divine Silhouette’s Instagram.",
       "focus": "Creative Producer",
-      "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBvStdXDwY4ZW2jz",
+      "source": "https://www.instagram.com/p/C_Odc-pzfEO/",
       "cover": "/media/pick-divine-silhouette.webp",
       "media": [
         {
@@ -528,6 +528,11 @@
           "src": "/media/divine-silhouette-s4.webp",
           "type": "image",
           "alt": "Healthy recipes spread for Divine Silhouette."
+        },
+        {
+          "src": "/media/divine-silhouette-instagram-self-care.webp",
+          "type": "image",
+          "alt": "Pink Divine Silhouette Instagram graphic featuring a self-care quote by Katie Reed."
         }
       ]
     },

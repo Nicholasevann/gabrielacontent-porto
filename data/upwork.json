@@ -1,0 +1,30 @@
+{
+  "url": "https://www.upwork.com/freelancers/~014e5af18e33a03d41",
+  "jobSuccess": 100,
+  "totalEarnings": "$7K+",
+  "completedJobs": 20,
+  "hours": 341,
+  "reviews": [
+    {
+      "project": "Social Media Specialist",
+      "comment": "Gabriela was amazing",
+      "context": "Completed contract"
+    },
+    {
+      "project": "Brand Identity Designer",
+      "comment": "The client praised the Nelens team’s work.",
+      "context": "Completed contract · Paraphrased with the current agency name",
+      "paraphrased": true
+    },
+    {
+      "project": "Create 10, Short Mobile Videos Using Canva",
+      "comment": "follows directions excellently",
+      "context": "Completed contract"
+    },
+    {
+      "project": "Designer with access to GPT+",
+      "comment": "Extremely professional, very open to feedback",
+      "context": "In progress when reviewed"
+    }
+  ]
+}

@@ -36,7 +36,10 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
   const [project, setProject] = useState<Project | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const defaultLimit = usePortfolioLimit();
-  const original = socialSource(project?.source ?? '');
+  const source = project?.source;
+  const original = socialSource(source ?? '');
+  const sourceHost = source && URL.canParse(source) ? new URL(source).hostname : '';
+  const showSource = sourceHost && !/(^|\.)canva\.(com|site)$/.test(sourceHost);
 
   const visible =
     filter === 'All'
@@ -176,14 +179,14 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
               {project.result && (
                 <p className="case-result">{project.result}</p>
               )}
-              {project.source && (
+              {showSource && (
                 <a
                   className="text-link"
-                  href={project.source}
+                  href={source}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {original?.format === 'Instagram Reels' ? 'Open on Instagram' : 'Original project'} ↗
+                  {original?.format.startsWith('Instagram') ? 'Open on Instagram' : 'Original project'} ↗
                 </a>
               )}
             </div>

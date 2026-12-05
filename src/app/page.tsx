@@ -6,6 +6,7 @@ import SocialGallery from '@/components/SocialGallery';
 import { readContent } from '@/lib/cms-store';
 import { creatorService, isCreatorProject } from '@/lib/services';
 import { mailConfigured } from '@/lib/contact-mail';
+import upwork from '../../data/upwork.json';
 
 export const dynamic = 'force-dynamic';
 
@@ -53,6 +54,11 @@ export default function Home() {
           <a className="text-link" href={'mailto:' + profile.email}>
             {profile.email}
           </a>
+          <div className="upwork-contact">
+            <a className="btn secondary" href={upwork.url} target="_blank" rel="noopener noreferrer">
+              View Upwork Profile <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
 
         <ContactForm canSend={mailConfigured()} whatsapp={profile.whatsapp} email={profile.email} />
