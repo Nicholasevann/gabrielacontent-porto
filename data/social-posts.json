@@ -5,11 +5,6 @@
     "cover": "/media/social-DGFHGYJSxDX.webp"
   },
   {
-    "title": "Apple · Glacier iPhone",
-    "url": "https://www.tiktok.com/@gabriela.dominiquee/video/7697141698157153557",
-    "cover": "/media/pick-glacier.webp"
-  },
-  {
     "title": "Ti Amo Bali · Slow Living in Tabanan",
     "url": "https://www.instagram.com/reel/DfOnVSHhqfN/",
     "cover": "/media/pick-ti-amo.webp"
@@ -75,11 +70,6 @@
     "cover": "/media/social-DEwoxssyEs3.webp"
   },
   {
-    "title": "Dior · Lipstick Unboxing",
-    "url": "https://www.instagram.com/reel/DDycv5wy43e/",
-    "cover": "/media/social-DDycv5wy43e.webp"
-  },
-  {
     "title": "Azarine · Ceraspray on the Go",
     "url": "https://www.instagram.com/reel/DDOw6FiyP_p/",
     "cover": "/media/social-DDOw6FiyP_p.webp"
@@ -110,6 +100,11 @@
     "cover": "/media/social-CYvtyyuFm-r.webp"
   },
   {
+    "title": "Apple · Glacier iPhone",
+    "url": "https://www.tiktok.com/@gabriela.dominiquee/video/7697141698157153557",
+    "cover": "/media/pick-glacier.webp"
+  },
+  {
     "title": "Apple · Mac mini M2",
     "url": "https://www.tiktok.com/@gabriela.dominiquee/video/7435870320784968978",
     "cover": "/media/social-7435870320784968978.webp"
@@ -123,5 +118,10 @@
     "title": "Apple · Cosmic Orange iPhone",
     "url": "https://www.tiktok.com/@gabriela.dominiquee/video/7575959179718839572",
     "cover": "/media/social-7575959179718839572.webp"
+  },
+  {
+    "title": "Dior · Lipstick Unboxing",
+    "url": "https://www.instagram.com/reel/DDycv5wy43e/",
+    "cover": "/media/social-DDycv5wy43e.webp"
   }
 ]

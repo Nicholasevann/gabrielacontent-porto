@@ -10,17 +10,17 @@
     "aboutImage": "/media/about.webp",
     "headline": "Stories with",
     "emphasis": "perspective.",
-    "experience": "These figures cover my work across client accounts and my own channels. The galleries below feature selected projects and posts.",
+    "experience": "These figures cover my work across client accounts and my own channels.",
     "toolkit": "I use CapCut for short-form edits and Photoshop, Illustrator, Canva and Figma for supporting graphics.",
     "feedback": "Clients highlighted responsive communication, attention to detail and openness to feedback.",
     "metrics": [
       {
-        "value": "100K+",
-        "label": "Followers gained"
+        "value": "500K+",
+        "label": "Followers gained across accounts"
       },
       {
         "value": "1M+",
-        "label": "Accounts reached"
+        "label": "Cumulative account reach"
       },
       {
         "value": "50+",
@@ -43,7 +43,7 @@
       "title": "Haley Kim",
       "summary": "For beauty creator Haley Kim, I planned TikTok content, wrote scripts and edited short makeup tutorials during the account’s first six months.",
       "focus": "Creative Producer",
-      "result": "The new account grew from zero to over 60,000 followers in six months.",
+      "result": "I managed Haley’s TikTok launch, writing scripts and editing makeup tutorials. Her account grew from 0 to over 60,000 followers in six months.",
       "source": "https://giraffe-f97g14.my.canva.site/#PBMyTs8wKz73B4QV",
       "cover": "/media/pick-haley-kim.webp",
       "media": [
@@ -150,7 +150,7 @@
       "title": "Arealama",
       "summary": "For an Indonesian Korean-thrift retailer, I planned campaigns around individual finds and the community shopping for them. The archive pairs campaign posts with local coverage in Bandung.",
       "focus": "Fashion retail · Social campaigns",
-      "result": "The original case study reports sales of more than IDR 1 billion during this work.",
+      "result": "While I managed Arealama’s social media, its following grew from 200,000 to around 400,000. The brand’s sales also reached IDR 1 billion during that time.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PBRrWDtsvh3MQ0Ht",
       "cover": "/media/arealama-s67.webp",
       "media": [
@@ -704,7 +704,7 @@
       "title": "The Sugar Baby",
       "summary": "I designed product graphics for this US skincare brand. The series pairs ingredient-led copy with a consistent pink palette across its Instagram posts.",
       "focus": "Skincare · Graphic design",
-      "result": "The original portfolio records growth from 80,000 to 130,000 Instagram followers during the collaboration.",
+      "result": "I designed product graphics for The Sugar Baby’s Instagram feed. During our collaboration, the account grew from 80,000 to 130,000 followers.",
       "source": "https://giraffe-f97g14.my.canva.site/portfolio-gabriela-isabell#PB3vWvHLKF9kb16x",
       "cover": "/media/sugar-baby-s43.webp",
       "media": [
@@ -850,13 +850,13 @@
       "focus": "Content Creator",
       "result": "The original portfolio reports more than 10,000 views per video.",
       "source": "https://giraffe-f97g14.my.canva.site/#PB0LJ1kqNYX05k4s",
-      "cover": "/media/pick-hair-styling.webp",
+      "cover": "/media/kitanara-tutorial.webp",
       "media": [
         {
           "src": "/media/styling-film.mp4",
           "type": "video",
           "alt": "A hair tutorial presented to camera.",
-          "poster": "/media/styling-film-poster.webp"
+          "poster": "/media/kitanara-tutorial.webp"
         },
         {
           "src": "/media/hair-styling-film-2.mp4",

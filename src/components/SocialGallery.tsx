@@ -99,7 +99,7 @@ export default function SocialGallery({ posts }: { posts: SocialPost[] }) {
           </li>
         ))}
       </ul>
-      {visible.length > defaultLimit && (
+      {visible.length > defaultLimit && !expanded && (
         <button
           type="button"
           className="btn secondary load"
