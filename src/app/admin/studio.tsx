@@ -469,8 +469,6 @@ export function Editor({
                   ['feedback', 'Client feedback'],
                   ['instagram', 'Instagram URL'],
                   ['tiktok', 'TikTok URL'],
-                  ['linkedin', 'LinkedIn URL'],
-                  ['whatsapp', 'WhatsApp URL'],
                 ] as const
               ).map(([key, label]) => (
                 <TextField

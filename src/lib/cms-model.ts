@@ -3,6 +3,7 @@ export const categories = {
   social: 'Social Media Specialist',
   creator: 'Content Creator',
   photo: 'Photography',
+  music: 'Music',
   archive: 'Related work',
 } as const;
 export type Category = keyof typeof categories;
@@ -41,8 +42,6 @@ export type Profile = {
   metrics?: { value: string; label: string }[];
   instagram?: string;
   tiktok?: string;
-  linkedin?: string;
-  whatsapp?: string;
 };
 export type ServiceCopy = { description: string; deliverables: string[] };
 type ServiceCopyMap = Partial<
@@ -117,8 +116,6 @@ export function validateContent(value: Portfolio): Portfolio {
     })),
     instagram: website(p.instagram),
     tiktok: website(p.tiktok),
-    linkedin: website(p.linkedin),
-    whatsapp: website(p.whatsapp),
   };
   if (!/^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(profile.email))
     throw new ContentError('Enter a valid contact email.');

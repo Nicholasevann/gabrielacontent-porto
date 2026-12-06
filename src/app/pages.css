@@ -401,7 +401,8 @@ body:has(.project-dialog[open]) {
   }
 }
 
-.work-archive:not(:first-child) {
+.work-archive:not(:first-child),
+.music-releases {
   margin-top: clamp(2.75rem, 5vw, 4.25rem);
   padding-top: clamp(2.25rem, 4vw, 3.25rem);
   border-top: 1px solid var(--line);
@@ -423,6 +424,28 @@ body:has(.project-dialog[open]) {
   font-size: clamp(2.2rem, 3.8vw, 3.5rem);
   letter-spacing: -0.055em;
   line-height: 1.08;
+}
+.music-release {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 2.5vw, 2rem);
+}
+.music-release + .music-release {
+  margin-top: 1.25rem;
+}
+.music-release > img {
+  width: clamp(5.5rem, 24vw, 9rem);
+  height: auto;
+  flex: none;
+}
+.music-release h3 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.18;
+  margin-block: 0.35rem;
+}
+.music-release .text-link {
+  display: inline-block;
+  margin-top: 0.55rem;
 }
 .social-grid {
   display: grid;

@@ -2,21 +2,16 @@
 import { useRef, useState, type FormEvent } from 'react';
 import { whatsappDigits } from '@/lib/phone';
 
-export default function ContactForm({ canSend, email, whatsapp }: {
-  canSend: boolean; email: string; whatsapp?: string;
+export default function ContactForm({ canSend, email }: {
+  canSend: boolean; email: string;
 }) {
   const requestId = useRef('');
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState('');
   const [draft, setDraft] = useState('');
-  const recipient = whatsapp?.match(/^https:\/\/wa\.me\/(\d+)\/?$/)?.[1];
-  const channel = recipient ? 'WhatsApp' : 'email';
   function draftLink(brief: string) {
-    const body = encodeURIComponent(brief);
-    return recipient
-      ? 'https://wa.me/' + recipient + '?text=' + body
-      : 'mailto:' + email + '?subject=Project%20enquiry&body=' + body;
+    return 'mailto:' + email + '?subject=Project%20enquiry&body=' + encodeURIComponent(brief);
   }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -88,13 +83,13 @@ export default function ContactForm({ canSend, email, whatsapp }: {
       </label>
       <p>{canSend
         ? 'I’ll reply to the WhatsApp number you share here.'
-        : 'This opens a draft in ' + channel + '. Press Send there to complete your enquiry.'}</p>
+        : 'This opens an email draft. Press Send there to complete your enquiry.'}</p>
       {error && <div role="alert">
         <p>{error}</p>
-        {draft && <a className="text-link" href={draftLink(draft)}>Continue via {channel} ↗</a>}
+        {draft && <a className="text-link" href={draftLink(draft)}>Continue via email ↗</a>}
       </div>}
       <button className="btn" disabled={sending}>
-        {sending ? 'Sending…' : canSend ? 'Send enquiry' : 'Continue via ' + channel + ' ↗'}
+        {sending ? 'Sending…' : canSend ? 'Send enquiry' : 'Continue via email ↗'}
       </button>
     </form>
   );

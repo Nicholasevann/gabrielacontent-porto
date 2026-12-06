@@ -8,5 +8,6 @@ export default async function LegacyProject({ params }: { params: Promise<{ id: 
   const { id } = await params;
   const project = readContent().projects.find(item => item.id === id);
   if (!project) notFound();
+  if (project.category === 'music') redirect('/#music');
   redirect(isCreatorProject(project) ? '/?project=' + encodeURIComponent(project.id) + '#portfolio' : '/#portfolio');
 }

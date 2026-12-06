@@ -1,4 +1,4 @@
-import type { Profile } from '@/lib/cms-model';
+import type { Profile, Project } from '@/lib/cms-model';
 import upwork from '../../data/upwork.json';
 
 function UpworkProfile() {
@@ -127,7 +127,7 @@ export function Clients({ p }: { p: Profile }) {
                 <span aria-hidden="true">★★★★★</span> 5.0/5 · Upwork
               </p>
               {'paraphrased' in review && review.paraphrased ? (
-                <p className="review-paraphrase">{review.comment}</p>
+                <p className="review-paraphrase">“{review.comment}”</p>
               ) : (
                 <blockquote cite={upwork.url}>“{review.comment}”</blockquote>
               )}
@@ -198,6 +198,33 @@ export function About({ p }: { p: Profile }) {
   );
 }
 
+export function MusicReleases({ releases }: { releases: Project[] }) {
+  if (!releases.length) return null;
+
+  return (
+    <section id="music" className="music-releases" aria-labelledby="music-heading">
+      <div className="social-header">
+        <h2 id="music-heading">Music.</h2>
+      </div>
+      {releases.map((release) => (
+        <article key={release.id} className="music-release">
+          <img src={release.cover} alt="" width={144} height={144} loading="lazy" />
+          <div>
+            {release.focus && <p className="eyebrow">{release.focus}</p>}
+            <h3>{release.title}</h3>
+            <p>{release.summary}</p>
+            {release.source && (
+              <a className="text-link" href={release.source} target="_blank" rel="noopener noreferrer">
+                Listen on Apple Music <span aria-hidden="true">↗</span>
+              </a>
+            )}
+          </div>
+        </article>
+      ))}
+    </section>
+  );
+}
+
 export function Footer({ p }: { p: Profile }) {
   return (
     <footer>
@@ -210,9 +237,7 @@ export function Footer({ p }: { p: Profile }) {
             [
               ['Instagram', p.instagram],
               ['TikTok', p.tiktok],
-              ['LinkedIn', p.linkedin],
               ['Upwork', upwork.url],
-              ['WhatsApp', p.whatsapp],
             ] as const
           ).map(([name, url]) =>
             url ? (

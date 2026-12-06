@@ -32,9 +32,7 @@
       }
     ],
     "instagram": "https://www.instagram.com/gabriela.dominiquee/",
-    "tiktok": "https://www.tiktok.com/@gabriela.dominiquee",
-    "linkedin": "https://www.linkedin.com/in/gabriela-isabell-dominique-kaparang-833bba26b/",
-    "whatsapp": "https://wa.me/6281573027842"
+    "tiktok": "https://www.tiktok.com/@gabriela.dominiquee"
   },
   "projects": [
     {
@@ -1652,6 +1650,22 @@
           "src": "/media/bali-paradise-suites-10.webp",
           "type": "image",
           "alt": "Bathroom with toilet, basin and shower screen — Bali Paradise Suites"
+        }
+      ]
+    },
+    {
+      "id": "right-here-next-to-you",
+      "category": "music",
+      "title": "Right Here Next to You",
+      "summary": "Gabriela Isabell · 6 July 2026",
+      "focus": "Single",
+      "source": "https://music.apple.com/id/album/right-here-next-to-you-single/6789613000",
+      "cover": "/media/right-here-next-to-you-single.webp",
+      "media": [
+        {
+          "src": "/media/right-here-next-to-you-single.webp",
+          "type": "image",
+          "alt": "Album artwork for Right Here Next to You by Gabriela Isabell."
         }
       ]
     }

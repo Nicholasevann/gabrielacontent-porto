@@ -1,5 +1,5 @@
 import SiteFrame from '@/components/SiteFrame';
-import { Hero, Clients, About } from '@/components/Sections';
+import { Hero, Clients, About, MusicReleases } from '@/components/Sections';
 import WorkGrid from '@/components/WorkGrid';
 import ContactForm from '@/components/ContactForm';
 import SocialGallery from '@/components/SocialGallery';
@@ -22,6 +22,7 @@ export default function Home() {
       <section id="portfolio" className="shell archive">
         <SocialGallery posts={socialPosts ?? []} />
         <WorkGrid projects={creatorWork} />
+        <MusicReleases releases={projects.filter((project) => project.category === 'music')} />
       </section>
       <section className="service-strip" id="services">
         <div className="shell creator-service">
@@ -61,7 +62,7 @@ export default function Home() {
           </div>
         </div>
 
-        <ContactForm canSend={mailConfigured()} whatsapp={profile.whatsapp} email={profile.email} />
+        <ContactForm canSend={mailConfigured()} email={profile.email} />
       </section>
     </SiteFrame>
   );
